@@ -67,7 +67,7 @@ Ook heb ik dit geprobeerd met de Dev Tools: Disable All Styles (all styling weg)
 
 En dit heb ik gedaan met Disabled Linked Style Sheets, maar dan verandert alleen de font-weight/font-size van het font. Dat is opzich niet storend.
 
-<img src="./img/fonts/telegraaf-linked-2" width=700px
+<img src="./img/fonts/telegraaf-linked-2" width=700px >
 
 
 ### App.ua
