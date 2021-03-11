@@ -1,5 +1,5 @@
 ## Browser Technologies
-[Intro](https://github.com/ralfz123/frontend-applications/wiki)
+[Intro](https://github.com/ralfz123/browser-technologies-2021/wiki)
 
 ### Assignment 2  
 - [#2 - Custom fonts 🌈](https://github.com/ralfz123/browser-technologies-2021/wiki/Feature-2---Custom-fonts)
