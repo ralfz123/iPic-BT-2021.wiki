@@ -72,3 +72,5 @@ En dit heb ik gedaan met Disabled Linked Style Sheets, maar dan verandert alleen
 
 ### App.ua
 Ik heb op deze website ook even gekeken van www.apps.ua/en, want hier heb ik in Chrome devtools in het tabje Network de custom fonts uitgezet en de laadtijd bekeken van de site met en zonder custom fonts. Tot mijn verbazing zijn de laadtijd van de site met en zonder hetzelfde.
+
+<img src="./img/fonts/app.font.png" width=700px>
